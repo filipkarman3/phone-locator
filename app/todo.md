@@ -1,0 +1,7 @@
+- X make the only content of the app an input text box
+- X create a function that is called every ten seconds which sends the phone's location to that IP (the input box anticipates the structure IP:PORT). this sending should occur even when the app is not focused
+- X underneath the text box, indicate whether the connection to the ip and port is valid or not. (in green: "IP and port found", in red: "IP and port not found")
+- X the entered IP addr and port should be saved such that the next time the app is opened, the input box is pre-filled
+- X create another input box that only takes numbers and it gives the number of seconds per location TCP send. this one should save as well
+- X given that a fairly high value can be set for the timing input box, i want the connection feedback message to be more responsive. it shouldn't wait until the next sendLocation call to update
+- X upon boot, display a notification that opens the app when clicked
